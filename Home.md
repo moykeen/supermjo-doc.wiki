@@ -1,3 +1,5 @@
+![screen shot](images/sc1.png)
+
 1. [[Getting started]]
 2. [[CSV file format]]
 3. [[Manage series properties]]
