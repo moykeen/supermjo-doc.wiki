@@ -1,4 +1,4 @@
-1. Getting started
+1. [Getting started](#aaa)
 2. CSV file format
 3. Manage series properties
 4. Interaction with the chart
