@@ -1,0 +1,1 @@
+Drop your file(s) into the chart view or source list pane.
