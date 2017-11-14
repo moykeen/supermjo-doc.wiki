@@ -3,8 +3,8 @@
 ### Import data
 
 Download these example CSV files.
-[temperture-Japan.csv](attach:temperture-Japan.csv),
-[temperture-Sydney.csv](attach:temperture-Sydney.csv).
+[temperature-Japan.csv](attach:temperature-Japan.csv),
+[temperature-Sydney.csv](attach:temperature-Sydney.csv).
 Drop them onto the chart view or source list pane. The
 dock icon also accepts drop.
 ![screen shot](images/gs1.png)
@@ -20,7 +20,7 @@ If you want to start over, press Ctrl-Z to get your changes undone.
 * You can select multiple series' in the source list so that edits you make are applied to the selections simultaneously.
   * Press Ctrl-A to select all. Or, select the first row named 'Data Sources' which is equivalent to select all the rows.
 
-'temperture-Sydney.csv' has been given its source CSV filename as is, because any legend title was specified in the source, which should of course be modified as 'Sydney'. Now we get:
+'temperature-Sydney.csv' has been given its source CSV filename as is, because any legend title was specified in the source, which should of course be modified as 'Sydney'. Now we get:
 
 ![screen shot](images/gs5.png)
 
