@@ -3,8 +3,8 @@
 ### Import data
 
 Download these example CSV files.
-[temperature-Japan.csv](attach:temperature-Japan.csv),
-[temperature-Sydney.csv](attach:temperature-Sydney.csv).
+[temperature-Japan.csv](temperature-Japan.csv "ALT CSV"),
+[temperature-Sydney.csv](temperature-Sydney.csv "ALT CSV").
 Drop them onto the chart view or source list pane. The
 dock icon also accepts drop.
 ![screen shot](images/gs1.png)
