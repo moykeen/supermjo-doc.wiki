@@ -50,7 +50,7 @@ click 'Export image' in the toolbar.
 
 # Overview of interface
 
-## Inspector pane
+### Inspector pane
 Basically, every edit to the chart is done
 in the inspector pane, which contains various controllers
 arranged in a categorized manner. Each category is foldable by clicking its header.
@@ -58,7 +58,7 @@ arranged in a categorized manner. Each category is foldable by clicking its head
 ![screen shot](images/gs2.png)
 
 
-# Source list pane
+### Source list pane
 The lefthand source list pane displays the list of the imported data.
 The contents of a selected item are also shown in the mini spread sheet below.
 
