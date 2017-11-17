@@ -60,7 +60,7 @@ arranged in a categorized manner. Each category is foldable by clicking its head
 
 ### Source list pane
 The lefthand source list pane displays the list of the imported data.
-The contents of a selected item are also shown in the mini spread sheet below.
+The contents of a selected item are also shown in the mini spread sheet underneath.
 
 A grouped item denotes multiple series' are imported from the same
 source file.
