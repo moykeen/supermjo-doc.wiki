@@ -8,3 +8,11 @@ The following limitations are, however, posed:
 * Only circle is available for the marker shape
 
 ![screen shot](images/misc1.png)
+
+
+## Math symbols
+
+
+
+as opposed to old mjograph which requires Latex installation,
+Super-MjoGraph has a built-in latex compilation facility

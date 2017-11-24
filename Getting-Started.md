@@ -1,4 +1,6 @@
-# Tutorial
+# First tutorial
+
+More advanced tutorials are provided in [[Example]]
 
 ### Import data
 
@@ -17,7 +19,7 @@ Select 'Tokyo' in the source list to display and control its details
 in the pane named 'Series properties'.
 If you want to start over, press Ctrl-Z to get your changes undone.
 
-* You can select multiple series' in the source list so that edits you make are applied to the selections simultaneously.
+* You can select multiple series in the source list so that edits you make are applied to the selections simultaneously.
   * Press Ctrl-A to select all. Or, select the first row named 'Data Sources' which is equivalent to select all the rows.
 
 'temperature-Sydney.csv' has been given its source CSV filename as is, because any legend title was specified in the source, which should of course be modified as 'Sydney'. Now we get:
@@ -62,9 +64,9 @@ arranged in a categorized manner. Each category is foldable by clicking its head
 The lefthand source list pane displays the list of the imported data.
 The contents of a selected item are also shown in the mini spread sheet underneath.
 
-A grouped item denotes multiple series' are imported from the same
+A grouped item denotes multiple series are imported from the same
 source file.
 Note that this grouping is to just ease management: you can regroup
-series' as you like without affect the chart.
+series as you like without affect the chart.
 
 ![screen shot](images/gs3.png)

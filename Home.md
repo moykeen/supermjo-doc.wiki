@@ -6,5 +6,6 @@
 4. [[Interaction with the chart]]
 5. [[Customize appearance]]
 6. [[Drawing objects]]
-8. [[Scripting]]
-9. [[Miscellaneous topics]]
+7. [[Scripting]]
+8. [[Miscellaneous topics]]
+9. [[Example]]
