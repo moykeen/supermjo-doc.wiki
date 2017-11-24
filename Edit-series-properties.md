@@ -32,6 +32,7 @@ series as you like without affect the resultant chart. To do this, click 'Re-gro
 * 'Twinkle' is an unique feature of Super-Mjograph that makes the selected series twinkle to appeal in the chart, in hope to help identify the one among many series.
   * You can also do this command by just double-clicking an item.
   * To avoid rendering delay, this command is turned off for very long series.
+  * You can also highlight one plot point by double-clicking the corresponding row in the mini spread sheet.
 
 
 ## Series Properties

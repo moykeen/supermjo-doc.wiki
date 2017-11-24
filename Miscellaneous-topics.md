@@ -12,7 +12,14 @@ The following limitations are, however, posed:
 
 ## Math symbols
 
+You can write Latex formula wherever normal texts are accepted, e.g., in the axis label, legend, and even in text annotation objects.
+As opposed to previous mjograph which requires your owrn Latex installation, Super-Mjograph has a built-in Latex compilation engine.
+You can therefore enjoy this functionality without suffering from complicated Latex installation.
 
+![screen shot](images/misc2.png)
 
-as opposed to old mjograph which requires Latex installation,
-Super-MjoGraph has a built-in latex compilation facility
+* To input a formula, just start typing with ``$``.
+
+* You cannot put together a normal text. For example, ``SNR $\gamma_b`` is invalid. A simple work-around is to use ``\text{}`` or ``\textsf{}``. For example, ``$\textsf{SNR } \gamma_b``
+
+* In default, formula style is inline. Use ``\displaystyle`` where appropriate.

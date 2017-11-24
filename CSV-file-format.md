@@ -59,6 +59,7 @@ Suppose we have the following CSV file:
 
 
 
+
 * The second option __'Treat as a set of single-column sereis' with  the first column being set as the shared X-axis'__ yeilds
 
 ![screen shot](images/csv3.png)
