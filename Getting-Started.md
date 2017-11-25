@@ -69,4 +69,4 @@ source file.
 Note that this grouping is to just ease management: you can regroup
 series as you like without affect the chart.
 
-![screen shot](images/gs3.png)
+![screen shot](images/gs3.png | width=50)
