@@ -57,8 +57,7 @@ Basically, every edit to the chart is done
 in the inspector pane, which contains various controllers
 arranged in a categorized manner. Each category is foldable by clicking its header.
 
-![screen shot](images/gs2.png)
-
+<img src="images/gs2.png" width="200px"/>
 
 ### Source list pane
 The lefthand source list pane displays the list of the imported data.
@@ -69,4 +68,4 @@ source file.
 Note that this grouping is to just ease management: you can regroup
 series as you like without affect the chart.
 
-![screen shot](images/gs3.png)
+<img src="images/gs3.png" width="200px"/>
