@@ -32,7 +32,7 @@ Internally, they are stored with being automatically mapped to 0, 1, 2, ... in t
 * Datetime values are also supported.
 We support many common formats such as ISO8601, even though not covering all. Internally, they are stored as an elapsed second from the epoch 1970/1/1.
 
-* There is no limit in the number of columns. But you are going to be warned when importing a file with too many columns (the threshold is set 250).
+* There is no limit in the number of columns. But you are going to be warned when importing a file with too many columns (the threshold is set to 250).
 
 
 ## Import mode
