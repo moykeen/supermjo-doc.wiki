@@ -18,7 +18,8 @@ You can therefore enjoy this functionality without suffering from complicated La
 
 ![screen shot](images/misc2.png)
 
-* To input a formula, just start typing with ``$``.
+* To input a formula, just start typing with ``$`` (no closing ``$`` is required).
+<img src="images/misc3.png" width="300px"/>
 
 * You cannot put together a normal text. For example, ``SNR $\gamma_b`` is invalid. A simple work-around is to use ``\text{}`` or ``\textsf{}``. For example, ``$\textsf{SNR } \gamma_b``
 

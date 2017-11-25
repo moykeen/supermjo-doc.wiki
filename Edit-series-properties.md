@@ -8,7 +8,7 @@ in the panels 'Coordinates' and 'Advanced Plot Parameters'.
 
 ## Source List
 
-![screen shot](images/esp1.png)
+<img src="images/esp1.png" width="300px"/>
 
 * This pane displays the list of the imported data.
 The contents of a selected item are also shown in the mini spread sheet underneath.
@@ -37,7 +37,8 @@ series as you like without affect the resultant chart. To do this, click 'Re-gro
 
 ## Series Properties
 
-![screen shot](images/esp2.png)
+
+<img src="images/esp2.png" width="300px"/>
 
 Almost all the controllers are obvious. Here, only a few stuff should be described.
 
@@ -48,7 +49,9 @@ Almost all the controllers are obvious. Here, only a few stuff should be describ
 
 
 ## Coordinates
-![screen shot](images/esp3.png)
+
+<img src="images/esp3.png" width="300px"/>
+
 
 This panel has two purposes, that is,
 * assigning an axis (primary/secondary) to a series
@@ -57,7 +60,9 @@ This panel has two purposes, that is,
 
 
 ## Advanced Plot Parameters
-![screen shot](images/esp4.png)
+
+<img src="images/esp4.png" width="300px"/>
+
 
 This panel gathers various parameters for advanced plot styles
 such as color/bubble charts.
