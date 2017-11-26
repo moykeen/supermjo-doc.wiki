@@ -78,6 +78,9 @@ Nothing
 ``plot(x, y=None, single_series=False, **param_dict)``
 
 Plot the given data in the frontmost figure.
+This function plays the central role and is smartly
+responsive with respect to a given data.
+
 
 ##### arguments
 * ``x, y``: _array-like_, specifically, ``list``, ``numpy.ndarray``, ``pandas.DataFrame``, or ``pandas.Series``.
@@ -91,26 +94,58 @@ Plot the given data in the frontmost figure.
   * ``xcoord``: (_bool or list of bools_) True if each series is displayed on the primary X-axis. (False means the secondary X-axis)
   * ``ycoord``: (_bool or list of bools_) the same parameter for Y-axis.
   * ``color``: (_integer/string or list of integers/strings_) color for each series. A color can be specified by a number or string code as defined below.
-
-  | Color | Number | Code|
-  | ---   | ---    | --- |
-  | red   | 0    | ``'r'`` |
-  | blue   | 1    | ``'b'`` |  
-
+  * ``shape``: (_integer/string or list of integers/strings_) shape used for the marker of each series. See the table below.  
+  * ``dash``: (_integer/string or list of integers/strings_) line dash type for each series. See the table below.  
+  * ``size``: (_integer or list of integers_) size (thickness) of line and marker, must be a natural number like 1, 2, ...
+  * ``id``: (_integer or list of integers_) an arbitrary ID given to each series. See the examples below for specific usage.
+  * ``style``: (_string or list of strings_) plot style for each series.
+  * ``assignment``: (_dict_) specifies column assignment for advanced plot styles. If this parameter is given, ``single_series`` is automatically set True.
+  * ``activation``: (_bool_) Setting this True lets Super-Mjograph get focused upon the call of plot.
 
 
 ##### returns
 Nothing
 
+##### color list
+| Color | Number | Code|
+| ---   | ---    | --- |
+| red   | 0    | ``'r'`` |
+| blue   | 1    | ``'b'`` |  
+| green   | 2    | ``'g'`` |
+| purple  | 3    | ``'p'`` |
+| orange   | 4    | ``'o'`` |
+| cyan   | 5    | ``'c'`` |
+| yellow   | 6    | ``'y'`` |
+| brown   | 7    | ``'n'`` |
+| magenta | 8 | ``'m'`` |
+| grey  | 9    | ``'e'`` |
+
+##### shape list
+| Shape | Number | Code|
+| ---   | ---    | --- |
+| circle   | 0    | ``'o'`` |
+| square   | 1    | ``'1'`` |
+| up-triangle   | 2    | ``'^'`` |
+| down-triangle   | 3    | ``'v'`` |
+| diamond   | 4    | ``'d'`` |
+| star   | 5    | ``'*'`` |
+| x-mark   | 6    | ``'x'`` |
+| cross   | 7    | ``'+'`` |
+
+
+##### line dash list
+| Type | Number | Code|
+| ---   | ---    | --- |
+| solid   | 0    | ``'-'`` |
+| dotted   | 1    | ``'..'`` |
+| dashed   | 2    | ``'--'`` |
+| alternately dashed and dotted   | 3    | ``'-.'`` |
+| dotted with interval  | 4    | ``'.. ..'`` |
+| sparsely dashed   | 5    | ``'- -'`` |
+
 ---
 
-## Details of ``plot``
-
-
-
-
-
-## Examples
+## Examples using ``plot``
 
 ```python:sample
 import supermjo as mjo
