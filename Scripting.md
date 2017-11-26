@@ -85,7 +85,7 @@ responsive with respect to the structure of the given array.
 ##### arguments
 * ``x, y``: _array-like_, specifically, ``list``, ``numpy.ndarray``, ``pandas.DataFrame``, or ``pandas.Series``.
   * If only ``x`` is given and ``single_series=False``, the columns of ``x`` are plotted as distinct series.
-    * If ``x`` is ``numpy.ndarray``, they are plotted versus an automatically generated X values 0, 1, 2, ...
+    * If ``x`` is ``list`` or ``numpy.ndarray``, they are plotted versus an automatically generated X sequence of 0, 1, 2, ...
     * If ``x`` is ``pandas.DataFrame`` or ``pandas.Series``, they are plotted versus the index of ``x``.
   * If only ``x`` is given and ``single_series=True``, ``x`` is treated as a single series having multiple columns.
   * If both ``x`` and ``y`` are given, it plots ``y`` versus ``x``, where ``x`` must be an 1-dim vector.
@@ -104,7 +104,7 @@ responsive with respect to the structure of the given array.
   * ``id``: (_integer or list of integers_) an arbitrary ID given to each series. See the examples below for specific usage.
   * ``style``: (_string or list of strings_) plot style for each series.
   * ``assignment``: (_dict_) specifies column assignment for advanced plot styles. If this parameter is given, ``single_series`` is automatically set True.
-  * ``activation``: (_bool_) Setting this True lets Super-Mjograph get focused upon the call of plot.
+  * ``activation``: (_bool_) Setting this True lets Super-Mjograph get focused upon the completion of plot.
 
 
 ##### returns

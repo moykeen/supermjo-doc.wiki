@@ -54,7 +54,8 @@ You can change it from 'Size setup' dialog.
 
 ## Batch control of appearance
 
-Basically, Super-Mjograph intends you to control appearance parameters (such as fonts) via GUI. However, it also offers a text-based manipulation for a prompt batch control of parameters. This feature enables to create your own appearance template.
+Basically, Super-Mjograph intends you to control appearance parameters (such as fonts) via GUI. However, it also offers a text-based manipulation for the batch control of the parameters.
+This feature also enables you to save your preference.
 
 * 'Appearance' dialog manages almost all the parameters
 associated with the appearance of the chart.

@@ -34,6 +34,7 @@ series as you like without affect the resultant chart. To do this, click 'Re-gro
   * To avoid rendering delay, this command is turned off for very long series.
   * You can also highlight one plot point by double-clicking the corresponding row in the mini spread sheet.
 
+[![https://gyazo.com/70cfad84a92030fdbfec2a9dd8c85496](https://i.gyazo.com/70cfad84a92030fdbfec2a9dd8c85496.gif)](https://gyazo.com/70cfad84a92030fdbfec2a9dd8c85496)
 
 ## Series Properties
 
