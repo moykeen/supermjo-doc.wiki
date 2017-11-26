@@ -79,13 +79,17 @@ Nothing
 
 Plot the given data in the frontmost figure.
 This function plays the central role and is smartly
-responsive with respect to a given data.
+responsive with respect to the structure of the given array.
 
 
 ##### arguments
 * ``x, y``: _array-like_, specifically, ``list``, ``numpy.ndarray``, ``pandas.DataFrame``, or ``pandas.Series``.
+  * If only ``x`` is given and ``single_series=False``, the columns of ``x`` are plotted as distinct series.
+    * If ``x`` is ``numpy.ndarray``, they are plotted versus an automatically generated X values 0, 1, 2, ...
+    * If ``x`` is ``pandas.DataFrame`` or ``pandas.Series``, they are plotted versus the index of ``x``.
+  * If only ``x`` is given and ``single_series=True``, ``x`` is treated as a single series having multiple columns.
+  * If both ``x`` and ``y`` are given, it plots ``y`` versus ``x``, where ``x`` must be an 1-dim vector.
 
-* ``single_series``: _bool_ indicates whether or not the given data is treated as a single series.
 
 * ``param_dict`` is a placeholder for keyword arguments that support the followings. All of them are optional.
   * ``line``: (_bool or list of bools_) line visibility for each series
