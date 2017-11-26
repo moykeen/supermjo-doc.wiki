@@ -1,10 +1,11 @@
 # Apple script interface
 
-Super-Mjograph has an Apple script interface with which
+Super-Mjograph has an AppleScript interface with which
 you can automate importing data from other programs.
-We intend that this Apple script interface is utilized as a proxy
+We intend that this AppleScript interface is utilized as a proxy
 to another language. In what follows, we describe a python interface.
 
+![system](images/scripting1.png)
 
 # supermjo-py
 
