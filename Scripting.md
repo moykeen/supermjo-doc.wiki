@@ -30,7 +30,7 @@ Open a new figure window, or bring to front an existing figure if the one with t
 
 
 ##### arguments
-``fig_id``: _integer_ 0 or 1 to 1023
+``fig_id``: _integer_ of 0 or 1 to 1023
 
 ##### returns
 Nothing
@@ -48,7 +48,7 @@ If the ``fig_id`` is -1, all of the existing figures are going to be closed. Not
 
 
 ##### arguments
-``fig_id``: _integer_ -1, 0, or 1 to 1023  
+``fig_id``: _integer_ of -1, 0, or 1 to 1023  
 
 ##### returns
 Nothing
@@ -70,7 +70,47 @@ Nothing
 Nothing
 
 
-## Simple example
+
+---
+### plot
+
+##### definition
+``plot(x, y=None, single_series=False, **param_dict)``
+
+Plot the given data in the frontmost figure.
+
+##### arguments
+* ``x, y``: _array-like_, specifically, ``list``, ``numpy.ndarray``, ``pandas.DataFrame``, or ``pandas.Series``.
+
+* ``single_series``: _bool_ indicates whether or not the given data is treated as a single series.
+
+* ``param_dict`` is a placeholder for keyword arguments that support the followings. All of them are optional.
+  * ``line``: (_bool or list of bools_) line visibility for each series
+  * ``marker`` or ``mark``: (_bool or list of bools_) marker visibility
+  * ``label``: (_string or list of strings_) label (i.e., legend text)
+  * ``xcoord``: (_bool or list of bools_) True if each series is displayed on the primary X-axis. (False means the secondary X-axis)
+  * ``ycoord``: (_bool or list of bools_) the same parameter for Y-axis.
+  * ``color``: (_integer/string or list of integers/strings_) color for each series. A color can be specified by a number or string code as defined below.
+
+  | Color | Number | Code|
+  | ---   | ---    | --- |
+  | red   | 0    | ``'r'`` |
+  | blue   | 1    | ``'b'`` |  
+
+
+
+##### returns
+Nothing
+
+---
+
+## Details of ``plot``
+
+
+
+
+
+## Examples
 
 ```python:sample
 import supermjo as mjo
