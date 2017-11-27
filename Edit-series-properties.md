@@ -41,7 +41,7 @@ series as you like without affect the resultant chart. To do this, click 'Re-gro
 
 <img src="images/esp2.png" width="300px"/>
 
-Almost all the controllers are obvious. Here, only a few stuff should be described.
+Almost all the controllers are obvious. Here, we describe only a few stuffs.
 
 * The checkboxes '=Line' underneath the color control and stepper in 'Marker' means whether or not the color and thickness conform to that of line, respectively. Hence, uncheck them if you want to set these properties of marker independently of line.
 

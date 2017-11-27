@@ -151,10 +151,108 @@ Nothing
 
 ## Examples using ``plot``
 
+### Preliminary
+
+* __You need to manually launch SuperMjograp.app__
+* import the following modules
+
 ```python:sample
 import supermjo as mjo
 import numpy as np
+import pandas as pd
+```
 
-x = np.random.randn(100)
+#### plot normal list and numpy array
+```python:sample
+x1 = [1.0, -1.2, 2.0, 4.5, 6.3]
+x2 = np.random.randn(5)
+mjo.plot(x1)
+mjo.plot(x2)
+```
+
+![screen shot](images/script-ex1.png)
+
+
+#### plot x vs y
+```python:sample
+x = np.linspace(0, 2*np.pi, 100)
+y = np.sin(x)
+mjo.plot(x, y, marker=False) # turn marker off
+```
+
+![screen shot](images/script-ex2.png)
+
+
+
+#### plot multiple series at once
+```python:sample
+x = np.linspace(0, 2*np.pi, 20)
+y1 = np.sin(x)
+y2 = np.cos(x)
+y3 = np.log(1+x)
+y = np.stack((y1, y2, y3)).T
+
+# several properties are specified
+mjo.plot(x, y, color=['g', 'o', 'm'], shape=['^', 'v', 's'], size=[1, 4, 4])
+```
+
+![screen shot](images/script-ex3.png)
+
+
+
+#### plot big data
+```python:sample
+# before execute this line, set rendering priority = speed
+x = np.random.randn(1000000, 2)
+mjo.plot(x) # takes less than 1 sec in my iMac 2017
+```
+
+![screen shot](images/script-ex4.png)
+
+
+#### plot pandas DataFrame
+```python:sample
+# generate dummy stock movement
+d_range = pd.date_range("2016/1/1", "2017/1/1", freq=pd.offsets.BDay(1))
+data = np.random.randn(len(d_range), 3).cumsum(axis=0)
+x = pd.DataFrame(columns=["stockA", "stockB", "stockC"], index=d_range, data=data)
+
 mjo.plot(x)
 ```
+
+![screen shot](images/script-ex5.png)
+
+
+#### advanced plot
+```python:sample
+x = np.random.randint(100, size=(100,  4))
+mjo.plot(x, single_series=True, style="color-bubble")
+
+# In the above call, the four columns correspond x, y, bubble size, and color, respectively.
+# These assignments can be customized using assignment keyword.
+# You can omit single_series=True if an assignment dict is specifically set.
+mjo.plot(x, style="color-bubble", assignment={"colorStrength":2, "bubbleRadius":3})
+```
+
+![screen shot](images/script-ex6.png)
+
+
+#### using ``id`` to perform animation
+
+```python:sample
+import time
+L = 5
+m = 100000
+
+# simulate the central limit theorem
+for n in range(1, 20):
+    time.sleep(0.1)
+    x = np.random.randint(L, size=(m,  n)).mean(axis=1)
+    prob, b = np.histogram(x, bins=100, range=(0, L-1), density=True)
+
+    # an arbitrary ID is set, so that the series in Super-Mjograph is overwritten upon every loop
+    mjo.plot(b[:-1], prob, style="stem", label="PDF", id=1)
+
+```
+
+[![https://gyazo.com/a774fc73db9efe80e5e262af2b35609e](https://i.gyazo.com/a774fc73db9efe80e5e262af2b35609e.gif)](https://gyazo.com/a774fc73db9efe80e5e262af2b35609e)
