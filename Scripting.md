@@ -75,7 +75,7 @@ Nothing
 ### plot
 
 ##### definition
-``plot(x, y=None, single_series=False, **param_dict)``
+``plot(x, y=None, single_series=False, activation=False, **param_dict)``
 
 Plot the given data in the frontmost figure.
 This function plays the central role and is smartly
@@ -89,6 +89,9 @@ responsive with respect to the structure of the given array.
     * If ``x`` is ``pandas.DataFrame`` or ``pandas.Series``, they are plotted versus the index of ``x``.
   * If only ``x`` is given and ``single_series=True``, ``x`` is treated as a single series having multiple columns.
   * If both ``x`` and ``y`` are given, it plots ``y`` versus ``x``, where ``x`` must be an 1-dim vector.
+
+* ``single_series``: (_bool_) controls how to interpret data as describe above.
+* ``activation``: (_bool_) Setting this True lets Super-Mjograph get focused upon the completion of plot.
 
 
 * ``param_dict`` is a placeholder for keyword arguments that support the followings. All of them are optional.
@@ -104,7 +107,7 @@ responsive with respect to the structure of the given array.
   * ``id``: (_integer or list of integers_) an arbitrary ID given to each series. See the examples below for specific usage.
   * ``style``: (_string or list of strings_) plot style for each series.
   * ``assignment``: (_dict_) specifies column assignment for advanced plot styles. If this parameter is given, ``single_series`` is automatically set True.
-  * ``activation``: (_bool_) Setting this True lets Super-Mjograph get focused upon the completion of plot.
+
 
 
 ##### returns
