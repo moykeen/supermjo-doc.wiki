@@ -9,6 +9,15 @@ The following limitations are, however, imposed:
 
 ![screen shot](images/misc1.png)
 
+### Improve rendering performance on Retina display
+
+Retina incurs rendering burden, since every pixel is just doubled.
+If you usually work with large datasets, it's better to turn it off.
+Open the information widget of SuperMjograph.app (Ctrl-I in Finder),
+and check 'Open in Low Resolution' as shown below.
+
+<img src="images/misc5.png" width="300px"/>
+
 
 ## Math symbols
 
